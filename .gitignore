@@ -1,0 +1,22 @@
+# Backend
+backend/target/
+backend/.mvn/
+*.class
+
+# Environment
+.env
+serviceAccountKey.json
+*-serviceAccountKey.json
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# macOS
+.DS_Store
